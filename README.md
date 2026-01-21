@@ -1,2 +1,5 @@
-# Domus_Nostra
-App para reservar salones en el ITSI
+# Firebase Studio
+
+This is a NextJS starter in Firebase Studio.
+
+To get started, ta
